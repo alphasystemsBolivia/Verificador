@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alpha Systems — Verificador de Billetes</title>
+<title>Alpha Fantasia — Verificador de Billetes</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Exo+2:wght@300;400;600&display=swap');
 
@@ -107,8 +107,9 @@
     font-weight: 400;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    opacity: 0.5;
+    opacity: 0.6;
     margin-top: 2px;
+    color: #1a1d1f;
   }
 
   /* Divider */
@@ -251,6 +252,15 @@
   }
 
   .disclaimer p:last-child { margin-bottom: 0; }
+
+  /* ── Individual denomination button colors ── */
+  .denom-btn[data-value="10"] { background: #c8dad9 !important; border-color: #c8dad9 !important; color: #1a1d1f !important; }
+  .denom-btn[data-value="20"] { background: #f8987f !important; border-color: #f8987f !important; color: #1a1d1f !important; }
+  .denom-btn[data-value="50"] { background: #bb93a2 !important; border-color: #bb93a2 !important; color: #1a1d1f !important; }
+  .denom-btn[data-value="10"].active { box-shadow: 0 0 0 3px rgba(200,218,217,0.6); }
+  .denom-btn[data-value="20"].active { box-shadow: 0 0 0 3px rgba(248,152,127,0.6); }
+  .denom-btn[data-value="50"].active { box-shadow: 0 0 0 3px rgba(187,147,162,0.6); }
+  .denom-label { color: #1a1d1f !important; }
 </style>
 </head>
 <body>
